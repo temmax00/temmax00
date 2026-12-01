@@ -34,8 +34,33 @@
 - [ ] การ์ดสถิติ ภาษาที่ใช้บ่อย streak และกราฟ contribution แสดงผล
 - [ ] งู: `snake.yml` รันผ่าน มี branch `output` พร้อม `github-snake.svg` และ `github-snake-dark.svg`
  
+## 🔗 ลิงก์ที่ยังต้องใส่จริง (placeholder '#')
+
+| # | แพลตฟอร์ม | ที่อยู่ใน README | สถานะ |
+|---|---|---|---|
+| 1 | GitLab | Connect | ⬜ รอ URL |
+| 2 | Freelancer | Connect | ⬜ รอ URL |
+| 3 | Behance | Connect | ⬜ รอ URL |
+| 4 | Product Hunt | Connect | ⬜ รอ URL |
+| 5 | ChatGPT | Connect | ⬜ รอ URL |
+| 6 | Claude | Connect | ⬜ รอ URL |
+| 7 | Gemini | Connect | ⬜ รอ URL |
+| 8 | Copilot | Connect | ⬜ รอ URL |
+| 9 | Perplexity | Connect | ⬜ รอ URL |
+| 10 | Grok | Connect | ⬜ รอ URL |
+| 11 | Pinterest | Connect | ⬜ รอ URL |
+| 12 | Reddit | Connect | ⬜ รอ URL |
+| 13 | WhatsApp | Connect | ⬜ รอ URL |
+| 14 | Messenger | Connect | ⬜ รอ URL |
+| 15 | Slack | Connect | ⬜ รอ URL |
+| 16 | Signal | Connect | ⬜ รอ URL |
+| 17 | Twitch | Connect | ⬜ รอ URL |
+
+> เปลี่ยน `#` เป็น URL จริงทีละแถว: แก้ทั้ง `README.md` และ `README.th.md` ใน commit เดียวกัน แล้วเปลี่ยนสถานะเป็น ✅
+
 **ก่อนติ๊ก ต้องทดสอบจริงทุกครั้ง**
 #### บันทึกการแก้
 - 01/12/2026 เขียน checklist.md 
 - 01/12/2026 ข้อ 1: เพิ่ม typing 4 ประโยค (EN `Fira Code` / TH `Kanit`), badge 4 อัน, followers, views; เปลี่ยนกฎ 325 บรรทัดเป็น parity ที่บังคับด้วย CI
 - 01/12/2026 ข้อ 2: เพิ่มไอคอนเทคโนโลยี (skillicons 8 ตัว), การ์ดผลงานเด่น 2 ใบ, ตาราง repo 2 แถว
+- 01/12/2026 ข้อ 3: ใส่ badge ครบ 17 แพลตฟอร์มเป็น placeholder `#` แล้ว — ลิงก์จริงยังรอเจ้าของ (ดูตารางด้านบน)
