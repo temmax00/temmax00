@@ -104,4 +104,13 @@
   <img width="100%" src="https://ghchart.rshah.org/7F5AF0/temmax00" alt="Contribution chart">
 </p>
 
+## งูจาก contribution
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/temmax00/temmax00/output/github-snake-dark.svg">
+    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/temmax00/temmax00/output/github-snake.svg">
+  </picture>
+</p>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,50:2CB67D,100:7F5AF0&height=110&section=footer" width="100%" alt="">
