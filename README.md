@@ -52,6 +52,7 @@
 
 | Repo | Description | Language | Updated |
 |---|---|---|---|
+| [cashflow](https://github.com/temmax00/cashflow) | No description yet | JavaScript | 2026-12-01 |
 | [termux-th](https://github.com/temmax00/termux-th) | Thai Termux guide | Markdown | 2026-12-01 |
 | [temmax00](https://github.com/temmax00/temmax00) | Profile | Markdown | 2026-12-01 |
 

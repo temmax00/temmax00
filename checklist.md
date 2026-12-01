@@ -71,3 +71,4 @@
 - 01/12/2026 ใส่ลิงก์ WhatsApp จริง https://wa.me/message/XHQYQVD4RUFPL1 แทน `#` ทั้ง 2 ไฟล์ (เหลือ placeholder 15 แถว)
 - 01/12/2026 ใส่ลิงก์ Reddit จริง https://www.reddit.com/user/Independent-Dig4353 แทน `#` ทั้ง 2 ไฟล์ (เหลือ placeholder 14 แถว; Reddit ตอบ 403 กับการตรวจอัตโนมัติจากเครื่องนี้ แม้บัญชีตัวอย่างก็ 403 — ควรเปิดในเบราว์เซอร์ยืนยันเอง)
 - 01/12/2026 ใส่ลิงก์ Pinterest จริง https://pin.it/2hVjDCrqD แทน `#` ทั้ง 2 ไฟล์ (เหลือ placeholder 13 แถว)
+- 01/12/2026 เพิ่ม repo ใหม่ `cashflow` (JavaScript) ในตาราง Repositories/โปรเจกต์ ทั้ง 2 ไฟล์; ยังไม่มี description จึงเขียนว่า "ยังไม่มีคำอธิบาย"
