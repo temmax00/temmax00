@@ -26,6 +26,33 @@
   <img src="https://komarev.com/ghpvc/?username=temmax00&style=for-the-badge&color=2CB67D&label=Views" alt="Profile views">
 </p>
 
+## Tech
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,linux,bash,python,nodejs,vscode,android&theme=dark" alt="Git, GitHub, Linux, Bash, Python, Node.js, VS Code, Android">
+</p>
+
+## Featured
+
+<p align="center">
+  <a href="https://github.com/temmax00/termux-th"><b>termux-th</b></a> — Thai Termux guide<br>
+  <img src="https://img.shields.io/github/stars/temmax00/termux-th?style=flat-square&color=7F5AF0" alt="termux-th stars">
+  <img src="https://img.shields.io/github/last-commit/temmax00/termux-th?style=flat-square&color=2CB67D" alt="termux-th last commit">
+</p>
+
+<p align="center">
+  <a href="https://github.com/temmax00"><b>temmax00</b></a> — This profile<br>
+  <img src="https://img.shields.io/github/stars/temmax00/temmax00?style=flat-square&color=7F5AF0" alt="temmax00 stars">
+  <img src="https://img.shields.io/github/last-commit/temmax00/temmax00?style=flat-square&color=2CB67D" alt="temmax00 last commit">
+</p>
+
+## Repositories
+
+| Repo | Description | Language | Updated |
+|---|---|---|---|
+| [termux-th](https://github.com/temmax00/termux-th) | Thai Termux guide | Markdown | 2026-12-01 |
+| [temmax00](https://github.com/temmax00/temmax00) | Profile | Markdown | 2026-12-01 |
+
 ## Connect
 
 <p align="center">
