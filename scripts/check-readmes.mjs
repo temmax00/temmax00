@@ -47,13 +47,25 @@ export function parseReadme(text) {
   const links = [];
   const images = [];
   const unsupported = [];
+  // An HTML block ends only at a blank line; a heading inside one is rendered
+  // as literal text, not as a heading (GitHub markdown behaves this way).
+  const HTML_BLOCK =
+    /^\s{0,3}<(p|div|h[1-6]|img|a|table|ul|ol|pre|blockquote|section|article|center|picture|source|span|br|hr)\b/i;
+  let inHtmlBlock = false;
 
   for (const line of String(text).split('\n')) {
+    if (line.trim() === '') inHtmlBlock = false;
+
     const h = line.match(HEADING);
     if (h) {
+      if (inHtmlBlock) {
+        unsupported.push(`heading swallowed into HTML block: ${line.trim()}`);
+      }
       headings.push({ level: h[1].length, imgs: 0, sources: 0, tables: 0 });
       continue;
     }
+
+    if (HTML_BLOCK.test(line)) inHtmlBlock = true;
 
     const section = headings[headings.length - 1];
     section.imgs += (line.match(/<img\b/gi) || []).length;

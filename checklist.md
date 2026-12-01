@@ -66,3 +66,4 @@
 - 01/12/2026 ข้อ 3: ใส่ badge ครบ 17 แพลตฟอร์มเป็น placeholder `#` แล้ว — ลิงก์จริงยังรอเจ้าของ (ดูตารางด้านบน)
 - 01/12/2026 ข้อ 4: เพิ่มการ์ดสถิติ 4 ใบ (profile-details, repos-per-language, streak, ghchart) — github-readme-stats/activity-graph ตายแล้วจึงไม่ใช้
 - 01/12/2026 ข้อ 4: snake.yml รันผ่าน (ทุก 12 ชม.) branch `output` มี SVG 2 ไฟล์ ฝังด้วย `<picture>` light/dark แล้ว
+- 01/12/2026 แก้หัวข้อ About me ที่ถูก HTML block กลืน (เพิ่มบรรทัดว่างคั่น); checker จับเคสนี้ได้แล้ว

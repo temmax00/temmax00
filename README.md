@@ -7,7 +7,9 @@
 <h1 align="center"><em>TEMMAX</em></h1>
 
 <p align="center"><em>OpenCode · AI agents · Automation</em></p>
+
 ---
+
 ## About me
 
 <p align="center">

@@ -125,3 +125,12 @@ test('empty alt allowed only for decorative capsule-render images', () => {
   const other = '# A\n\n## X\n\n<img src="https://a/1.svg" alt="">\n';
   assert.equal(pair(other, other).ok, false);
 });
+
+test('heading directly after an HTML block is swallowed and fails', () => {
+  const bad = '# A\n\n<p>intro</p>\n---\n## X\n';
+  const r = pair(bad, bad);
+  assert.equal(r.ok, false);
+  assert.match(r.problems.join('\n'), /HTML block/);
+  const good = '# A\n\n<p>intro</p>\n\n---\n\n## X\n';
+  assert.equal(pair(good, good).ok, true);
+});

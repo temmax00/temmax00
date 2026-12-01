@@ -8,6 +8,8 @@
 
 <p align="center"><em>OpenCode · AI agents · ระบบอัตโนมัติ</em></p>
 
+---
+
 ## เกี่ยวกับผม
 
 <p align="center">
