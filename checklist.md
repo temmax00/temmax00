@@ -51,7 +51,7 @@
 | 11 | Pinterest | Connect | ⬜ รอ URL |
 | 12 | Reddit | Connect | ⬜ รอ URL |
 | 13 | WhatsApp | Connect | ⬜ รอ URL |
-| 14 | Messenger | Connect | ⬜ รอ URL |
+| 14 | Messenger | Connect | ✅ https://m.me/saharat.yt29 |
 | 15 | Slack | Connect | ⬜ รอ URL |
 | 16 | Signal | Connect | ⬜ รอ URL |
 | 17 | Twitch | Connect | ⬜ รอ URL |
@@ -67,3 +67,4 @@
 - 01/12/2026 ข้อ 4: เพิ่มการ์ดสถิติ 4 ใบ (profile-details, repos-per-language, streak, ghchart) — github-readme-stats/activity-graph ตายแล้วจึงไม่ใช้
 - 01/12/2026 ข้อ 4: snake.yml รันผ่าน (ทุก 12 ชม.) branch `output` มี SVG 2 ไฟล์ ฝังด้วย `<picture>` light/dark แล้ว
 - 01/12/2026 แก้หัวข้อ About me ที่ถูก HTML block กลืน (เพิ่มบรรทัดว่างคั่น); checker จับเคสนี้ได้แล้ว
+- 01/12/2026 ใส่ลิงก์ Messenger จริง https://m.me/saharat.yt29 แทน `#` ทั้ง 2 ไฟล์ (เหลือ placeholder 16 แถว)
