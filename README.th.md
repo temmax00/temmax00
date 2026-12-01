@@ -10,6 +10,22 @@
 
 ## เกี่ยวกับผม
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Kanit&size=22&pause=1200&color=7F5AF0&center=true&vCenter=true&width=600&lines=%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2%20OpenCode%20%E0%B9%81%E0%B8%A5%E0%B8%B0%20AI%20agents.%3B%E0%B8%AD%E0%B8%B0%E0%B9%84%E0%B8%A3%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%97%E0%B8%B3%E0%B8%8B%E0%B9%89%E0%B8%B3%20%E0%B8%9C%E0%B8%A1%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%A1%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%B3%E0%B9%80%E0%B8%AD%E0%B8%87.%3B%E0%B9%84%E0%B8%97%E0%B8%A2%20%C2%B7%20%E0%B8%AD%E0%B8%B1%E0%B8%87%E0%B8%81%E0%B8%A4%E0%B8%A9%20%E0%B9%80%E0%B8%82%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B8%84%E0%B8%B9%E0%B9%88%E0%B8%81%E0%B8%B1%E0%B8%99%E0%B9%80%E0%B8%AA%E0%B8%A1%E0%B8%AD.%3B%E0%B8%95%E0%B8%AD%E0%B8%99%E0%B8%99%E0%B8%B5%E0%B9%89%3A%20%E0%B9%80%E0%B8%84%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%A1%E0%B8%B7%E0%B8%AD%20Termux%20%E0%B9%81%E0%B8%A5%E0%B8%B0%20workflow%20AI" alt="สร้างของด้วย OpenCode และ AI agents อะไรที่ทำซ้ำผมให้มันทำเอง ไทยและอังกฤษเขียนคู่กันเสมอ ตอนนี้เครื่องมือ Termux และ workflow AI">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/OpenCode-7F5AF0?style=for-the-badge" alt="OpenCode">
+  <img src="https://img.shields.io/badge/AI%20agents-16161A?style=for-the-badge" alt="AI agents">
+  <img src="https://img.shields.io/badge/Automation-2CB67D?style=for-the-badge" alt="Automation">
+  <img src="https://img.shields.io/badge/Termux-36BCF7?style=for-the-badge" alt="Termux">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/followers/temmax00?style=for-the-badge&label=Followers&color=36BCF7" alt="GitHub followers">
+  <img src="https://komarev.com/ghpvc/?username=temmax00&style=for-the-badge&color=2CB67D&label=Views" alt="Profile views">
+</p>
+
 ## เชื่อมต่อกับ TEMMAX
 
 <p align="center">
