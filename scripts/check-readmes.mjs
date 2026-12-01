@@ -46,6 +46,7 @@ export function parseReadme(text) {
   const headings = [{ level: 0, imgs: 0, sources: 0, tables: 0 }];
   const links = [];
   const images = [];
+  const unsupported = [];
 
   for (const line of String(text).split('\n')) {
     const h = line.match(HEADING);
@@ -59,8 +60,22 @@ export function parseReadme(text) {
     section.sources += (line.match(/<source\b/gi) || []).length;
     if (TABLE_SEP.test(line)) section.tables += 1;
 
-    for (const m of line.matchAll(/!?\[([^\]]*)\]\(([^)\s]+)\)/g)) {
-      links.push({ raw: m[2], key: normalizeLink(m[2]), label: m[1] || null });
+    // Reference-style links/images cannot be resolved without a definition
+    // pass, so they are rejected loudly instead of being silently skipped.
+    if (/^\s{0,3}\[[^\]]+\]:\s*\S+/.test(line)) {
+      unsupported.push(`reference-style definition: ${line.trim()}`);
+    } else if (/\[[^\]]*\]\[[^\]]*\]/.test(line)) {
+      unsupported.push(`reference-style link: ${line.trim()}`);
+    }
+
+    for (const m of line.matchAll(/(!?)\[([^\]]*)\]\(([^)\s]+)\)/g)) {
+      const isImage = m[1] === '!';
+      const label = m[2] || null;
+      if (isImage) {
+        section.imgs += 1;
+        images.push({ alt: m[2], src: m[3] });
+      }
+      links.push({ raw: m[3], key: normalizeLink(m[3]), label });
     }
 
     for (const m of line.matchAll(/<(a|img|source)\b([^>]*)>/gi)) {
@@ -89,7 +104,7 @@ export function parseReadme(text) {
     }
   }
 
-  return { headings, links, images };
+  return { headings, links, images, unsupported };
 }
 
 export function checkPair(enText, thText, opts = {}) {
@@ -131,6 +146,10 @@ export function checkPair(enText, thText, opts = {}) {
     ['EN', en],
     ['TH', th],
   ]) {
+    for (const item of doc.unsupported) {
+      problems.push(`${name}: unsupported markdown ${item}`);
+    }
+
     for (const link of doc.links) {
       const raw = link.raw ?? '';
       if (raw === '#' || raw.startsWith('#') || ABSOLUTE.test(raw)) continue;
