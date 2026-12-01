@@ -31,7 +31,7 @@
 - [ ] ใส่ลิงก์จริงแทน `#` (GitLab, Freelancer, Behance, Product Hunt, AI 6 ตัว, Pinterest, Reddit, WhatsApp, Messenger, Slack, Signal, Twitch)
 
 ### 4. สถิติ
-- [ ] การ์ดสถิติ ภาษาที่ใช้บ่อย streak และกราฟ contribution แสดงผล
+- [x] การ์ดสถิติ ภาษาที่ใช้บ่อย streak และกราฟ contribution แสดงผล
 - [ ] งู: `snake.yml` รันผ่าน มี branch `output` พร้อม `github-snake.svg` และ `github-snake-dark.svg`
  
 ## 🔗 ลิงก์ที่ยังต้องใส่จริง (placeholder '#')
@@ -64,3 +64,4 @@
 - 01/12/2026 ข้อ 1: เพิ่ม typing 4 ประโยค (EN `Fira Code` / TH `Kanit`), badge 4 อัน, followers, views; เปลี่ยนกฎ 325 บรรทัดเป็น parity ที่บังคับด้วย CI
 - 01/12/2026 ข้อ 2: เพิ่มไอคอนเทคโนโลยี (skillicons 8 ตัว), การ์ดผลงานเด่น 2 ใบ, ตาราง repo 2 แถว
 - 01/12/2026 ข้อ 3: ใส่ badge ครบ 17 แพลตฟอร์มเป็น placeholder `#` แล้ว — ลิงก์จริงยังรอเจ้าของ (ดูตารางด้านบน)
+- 01/12/2026 ข้อ 4: เพิ่มการ์ดสถิติ 4 ใบ (profile-details, repos-per-language, streak, ghchart) — github-readme-stats/activity-graph ตายแล้วจึงไม่ใช้

@@ -89,4 +89,19 @@
   <a href="#" aria-label="Twitch"><img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch"></a>
 </p>
 
+## Stats
+
+<p align="center">
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=temmax00&theme=tokyonight" alt="Profile details">
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=temmax00&theme=tokyonight" alt="Repositories per language">
+</p>
+
+<p align="center">
+  <img height="180" src="https://streak-stats.demolab.com?user=temmax00&theme=tokyonight&hide_border=true" alt="Commit streak">
+</p>
+
+<p align="center">
+  <img width="100%" src="https://ghchart.rshah.org/7F5AF0/temmax00" alt="Contribution chart">
+</p>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,50:2CB67D,100:7F5AF0&height=110&section=footer" width="100%" alt="">
