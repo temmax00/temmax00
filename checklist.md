@@ -49,7 +49,7 @@
 | 9 | Perplexity | Connect | ⬜ รอ URL |
 | 10 | Grok | Connect | ⬜ รอ URL |
 | 11 | Pinterest | Connect | ⬜ รอ URL |
-| 12 | Reddit | Connect | ⬜ รอ URL |
+| 12 | Reddit | Connect | ✅ https://www.reddit.com/user/Independent-Dig4353 |
 | 13 | WhatsApp | Connect | ✅ https://wa.me/message/XHQYQVD4RUFPL1 |
 | 14 | Messenger | Connect | ✅ https://m.me/saharat.yt29 |
 | 15 | Slack | Connect | ⬜ รอ URL |
@@ -69,3 +69,4 @@
 - 01/12/2026 แก้หัวข้อ About me ที่ถูก HTML block กลืน (เพิ่มบรรทัดว่างคั่น); checker จับเคสนี้ได้แล้ว
 - 01/12/2026 ใส่ลิงก์ Messenger จริง https://m.me/saharat.yt29 แทน `#` ทั้ง 2 ไฟล์ (เหลือ placeholder 16 แถว)
 - 01/12/2026 ใส่ลิงก์ WhatsApp จริง https://wa.me/message/XHQYQVD4RUFPL1 แทน `#` ทั้ง 2 ไฟล์ (เหลือ placeholder 15 แถว)
+- 01/12/2026 ใส่ลิงก์ Reddit จริง https://www.reddit.com/user/Independent-Dig4353 แทน `#` ทั้ง 2 ไฟล์ (เหลือ placeholder 14 แถว; Reddit ตอบ 403 กับการตรวจอัตโนมัติจากเครื่องนี้ แม้บัญชีตัวอย่างก็ 403 — ควรเปิดในเบราว์เซอร์ยืนยันเอง)
