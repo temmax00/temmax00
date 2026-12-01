@@ -1,0 +1,9 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,50:2CB67D,100:36BCF7&height=160&section=header&animation=fadeIn" width="100%" alt="">
+
+<p align="center">
+  <a href="README.md"><i>English</i></a> &middot; <i>ภาษาไทย</i>
+</p>
+
+<h1 align="center"><em>TEMMAX</em></h1>
+
+<p align="center"><em>OpenCode · AI agents · ระบบอัตโนมัติ</em></p>
