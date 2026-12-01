@@ -1,0 +1,16 @@
+name: readme-parity
+on:
+  push:
+    paths: ["README*.md", "checklist.md", "scripts/**", ".github/workflows/readme-parity.yml"]
+  pull_request:
+    paths: ["README*.md", "checklist.md", "scripts/**", ".github/workflows/readme-parity.yml"]
+  workflow_dispatch:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: node --test scripts/
+      - run: node scripts/check-readmes.mjs

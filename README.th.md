@@ -8,7 +8,9 @@
 
 <p align="center"><em>OpenCode · AI agents · ระบบอัตโนมัติ</em></p>
 
-<h2 align="center">เชื่อมต่อกับ TEMMAX</h2>
+## เกี่ยวกับผม
+
+## เชื่อมต่อกับ TEMMAX
 
 <p align="center">
   <a href="https://github.com/temmax00"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>

@@ -8,10 +8,10 @@
 
 <p align="center"><em>OpenCode · AI agents · Automation</em></p>
 ---
-# About Me 🚀 
+## About me
 
 
-<h2 align="center">Connect with TEMMAX</h2>
+## Connect
 
 <p align="center">
   <a href="https://github.com/temmax00"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>

@@ -1,0 +1,69 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { checkPair, normalizeLink } from './check-readmes.mjs';
+
+const pair = (en, th, opts = {}) => checkPair(en, th, { exists: () => true, ...opts });
+
+test('identical structure passes', () => {
+  const en = '# A\n\n## About me\n\n<img src="https://img.shields.io/x.svg" alt="x">\n';
+  assert.equal(pair(en, en).ok, true);
+});
+
+test('heading missing in TH fails', () => {
+  const en = '# A\n\n## About me\n\n## Connect\n';
+  const th = '# A\n\n## เชื่อมต่อ\n';
+  const r = pair(en, th);
+  assert.equal(r.ok, false);
+  assert.match(r.problems.join('\n'), /heading/);
+});
+
+test('image count differs fails', () => {
+  const en = '# A\n\n## X\n\n<img src="https://a/1.svg" alt="1"><img src="https://a/2.svg" alt="2">\n';
+  const th = '# A\n\n## X\n\n<img src="https://a/1.svg" alt="1">\n';
+  assert.equal(pair(en, th).ok, false);
+});
+
+test('link only in EN fails', () => {
+  const en = '# A\n\n## X\n\n<a href="https://gitlab.com/me"><img src="https://i/1.svg" alt="GitLab"></a>\n';
+  const th = '# A\n\n## X\n\n<img src="https://i/1.svg" alt="GitLab">\n';
+  const r = pair(en, th);
+  assert.equal(r.ok, false);
+  assert.match(r.problems.join('\n'), /gitlab\.com/);
+});
+
+test('typing svg with different query text is the same link', () => {
+  const en = '# A\n\n## X\n\n<img src="https://readme-typing-svg.demolab.com?lines=hello" alt="hi">\n';
+  const th = '# A\n\n## X\n\n<img src="https://readme-typing-svg.demolab.com?lines=สวัสดี&font=Kanit" alt="hi">\n';
+  assert.equal(pair(en, th).ok, true);
+});
+
+test('language switcher pair is exempt', () => {
+  const en = '# A\n\n<a href="README.th.md">ภาษาไทย</a>\n';
+  const th = '# A\n\n<a href="README.md">English</a>\n';
+  assert.equal(pair(en, th).ok, true);
+});
+
+test('missing relative target fails', () => {
+  const en = '# A\n\n<a href="gone.md">x</a>\n';
+  const r = pair(en, en, { exists: () => false });
+  assert.equal(r.ok, false);
+  assert.match(r.problems.join('\n'), /gone\.md/);
+});
+
+test('placeholder without checklist entry fails, with entry passes', () => {
+  const en = '# A\n\n<a href="#" aria-label="GitLab"><img src="https://i/1.svg" alt="GitLab"></a>\n';
+  assert.equal(pair(en, en, { checklistText: '' }).ok, false);
+  const checklist = '| 1 | GitLab | Connect | ⬜ |\n';
+  assert.equal(pair(en, en, { checklistText: checklist }).ok, true);
+});
+
+test('image without alt fails', () => {
+  const en = '# A\n\n<img src="https://i/1.svg">\n';
+  assert.equal(pair(en, en).ok, false);
+});
+
+test('normalizeLink strips query and resolves relative', () => {
+  assert.equal(normalizeLink('https://A.example/x.svg?a=1#b'), 'a.example/x.svg');
+  assert.equal(normalizeLink('README.th.md'), 'github.com/temmax00/temmax00/blob/main/README.th.md');
+  assert.equal(normalizeLink('#anchor'), null);
+});
